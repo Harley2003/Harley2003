@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Hi, I'm Harley — Front-End Developer</title>
+  <desc id="hero-desc">Light mode Aurora Blueprint Grid header banner for Nguyên Tâm (@Harley2003)</desc>
+  <defs>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d0d7de" />
+    </pattern>
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="860" height="220" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, -10px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-20px, 12px); }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-200px); opacity: 0; }
+      18% { opacity: 0.9; }
+      82% { opacity: 0.9; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .orb-a { animation: floatA 8s ease-in-out infinite; }
+    .orb-b { animation: floatB 10s ease-in-out infinite; }
+    .beam-line { animation: sweep 6s ease-in-out infinite; }
+    .status-dot { animation: pulse 2.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .orb-a, .orb-b, .beam-line, .status-dot { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="860" height="220" fill="#f8fafc" />
+    <rect width="860" height="220" fill="url(#dot-grid)" />
+    <circle class="orb-a" cx="205" cy="56" r="175" fill="url(#orb-cyan)" />
+    <circle class="orb-b" cx="685" cy="172" r="190" fill="url(#orb-indigo)" />
+    <rect class="beam-line" x="0" y="0" width="200" height="2" fill="url(#beam)" />
+    <rect x="0.75" y="0.75" width="858.5" height="218.5" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.2" />
+
+    <!-- Role pill -->
+    <rect x="336" y="32" width="188" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+    <circle class="status-dot" cx="353" cy="45" r="3.5" fill="#1a7f37" />
+    <text x="438" y="49" text-anchor="middle" fill="#0284c7" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em">FRONT-END DEVELOPER</text>
+
+    <!-- Main headline -->
+    <text x="430" y="114" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.02em">Hi, I'm Harley</text>
+    <text x="430" y="149" text-anchor="middle" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Building fast, crisp web products with React, Next.js &amp; TypeScript</text>
+    <text x="430" y="184" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Nguyên Tâm  ·  @Harley2003</text>
+  </g>
+</svg>
