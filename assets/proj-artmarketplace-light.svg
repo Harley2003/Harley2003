@@ -1,57 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" width="420" height="190" role="img" aria-labelledby="pt-artmarketplace">
-  <title id="pt-artmarketplace">ArtMarketplace — Portfolio Project Card</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 136" width="860" height="136" role="img" aria-labelledby="pt-artmarketplace">
+  <title id="pt-artmarketplace">ArtMarketplace — Digital art marketplace spanning frontend, backend &amp; smart contracts.</title>
   <defs>
-    <radialGradient id="cg" cx="88%" cy="22%" r="55%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    <clipPath id="pc"><rect width="860" height="136" rx="12"/></clipPath>
+    <clipPath id="pm"><rect x="542" y="18" width="292" height="118" rx="9"/></clipPath>
+    <radialGradient id="pg" cx="84%" cy="30%" r="42%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cbeam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    <linearGradient id="p-shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.8)" stop-opacity="0"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.8)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.8)" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cc"><rect width="420" height="190" rx="14"/></clipPath>
+    <linearGradient id="p-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
   </defs>
-  <style>
-    @keyframes af { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
-    @keyframes af2 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(5px)} }
-    @keyframes sp { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.25;transform:scale(0.6)} }
-    @keyframes orb { from{stroke-dashoffset:16} to{stroke-dashoffset:0} }
-    @keyframes prog { 0%{transform:scaleX(0.25)} 50%{transform:scaleX(1)} 100%{transform:scaleX(0.25)} }
-    @keyframes spinR { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
-    @keyframes scanC { 0%{transform:translateX(-150px);opacity:0} 20%{opacity:1} 80%{opacity:1} 100%{transform:translateX(440px);opacity:0} }
-    @keyframes pls { 0%,100%{opacity:1} 50%{opacity:0.3} }
-    .art-float { animation: af 4.2s ease-in-out infinite; }
-    .art-float2 { animation: af2 3.6s ease-in-out infinite; }
-    .spark { animation: sp 2.2s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
-    .spark2 { animation: sp 2.6s ease-in-out infinite; animation-delay:-1s; transform-box:fill-box; transform-origin:center; }
-    .orb { animation: orb 2.2s linear infinite; }
-    .prog { animation: prog 4s ease-in-out infinite; transform-box:fill-box; transform-origin:left center; }
-    .ring { animation: spinR 7s linear infinite; transform-box:fill-box; transform-origin:center; }
-    .cscan { animation: scanC 5.2s ease-in-out infinite; }
-    .pulse { animation: pls 1.8s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) { .art-float,.art-float2,.spark,.spark2,.orb,.prog,.ring,.cscan,.pulse { animation:none; } }
-  </style>
-  <g clip-path="url(#cc)">
-    <rect width="420" height="190" fill="#ffffff"/>
-    <rect width="420" height="190" fill="url(#cg)"/>
-    <rect class="cscan" x="0" y="0" width="140" height="2" fill="url(#cbeam)"/>
-    <rect x="0.75" y="0.75" width="418.5" height="188.5" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+  
+  <g clip-path="url(#pc)">
+    <rect width="860" height="136" fill="#ffffff"/>
+    <rect width="860" height="136" fill="url(#pg)"/>
+    <rect x="12" y="0.5" width="836" height="1" fill="url(#p-shine)"/>
 
-    <!-- Status Pill -->
-    <rect x="20" y="19" width="114" height="24" rx="12" fill="#f1f5f9" stroke="#d0d7de"/>
-    <circle cx="30" cy="31" r="3.2" fill="#6366f1"/>
-    <text x="41" y="34.5" fill="#6366f1" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.2" font-weight="700" letter-spacing="0.06em">FULL-STACK ↗</text>
+    <!-- Left Content -->
+    <text x="32" y="42" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.02em">ArtMarketplace</text>
+    <rect x="445.1" y="25" width="70.9" height="22" rx="11" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/><text x="455.1" y="39.3" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.05em">GITHUB</text><path d="M499.0 39.5 L506.2 32.3 M501.3 32.3 H506.2 V37.2" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="71" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">Digital art marketplace spanning frontend, backend &amp; smart contracts.</text>
+    <rect x="32.0" y="92" width="84.0" height="24" rx="6" fill="#f6f8fa" stroke="#e5eaf0" stroke-width="1"/><text x="74.0" y="107.6" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">TypeScript</text><rect x="124.0" y="92" width="71.2" height="24" rx="6" fill="#f6f8fa" stroke="#e5eaf0" stroke-width="1"/><text x="159.6" y="107.6" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Frontend</text><rect x="203.2" y="92" width="64.8" height="24" rx="6" fill="#f6f8fa" stroke="#e5eaf0" stroke-width="1"/><text x="235.6" y="107.6" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Backend</text><rect x="276.0" y="92" width="45.6" height="24" rx="6" fill="#f6f8fa" stroke="#e5eaf0" stroke-width="1"/><text x="298.8" y="107.6" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Web3</text>
 
-    <!-- Mini Animated Artwork -->
-    <ellipse cx="362" cy="56" rx="34" ry="11" fill="none" stroke="#6366f1" stroke-width="1.1" stroke-dasharray="4 4" class="orb" transform="rotate(-14 362 56)"/><g class="art-float"><g><polygon points="336.0,30.0 362.0,45.0 362.0,75.0 336.0,60.0" fill="#818cf8" stroke="#ddd6fe" stroke-width="0.8" stroke-linejoin="round"/><polygon points="388.0,30.0 362.0,45.0 362.0,75.0 388.0,60.0" fill="#4f46e5" stroke="#ddd6fe" stroke-width="0.8" stroke-linejoin="round"/><polygon points="362.0,15.0 388.0,30.0 362.0,45.0 336.0,30.0" fill="#c4b5fd" stroke="#ddd6fe" stroke-width="0.8" stroke-linejoin="round"/></g></g><g class="art-float2"><g><polygon points="388.0,35.0 396.6,40.0 396.6,50.0 388.0,45.0" fill="#0ea5e9" stroke="#bae6fd" stroke-width="0.6" stroke-linejoin="round"/><polygon points="405.3,35.0 396.6,40.0 396.6,50.0 405.3,45.0" fill="#0369a1" stroke="#bae6fd" stroke-width="0.6" stroke-linejoin="round"/><polygon points="396.6,30.0 405.3,35.0 396.6,40.0 388.0,35.0" fill="#7dd3fc" stroke="#bae6fd" stroke-width="0.6" stroke-linejoin="round"/></g></g>
+    <!-- Right Bottom-Flush Product Preview -->
+    <g clip-path="url(#pm)">
+      <rect x="542" y="18" width="292" height="118" fill="#ffffff"/>
+      <rect x="542" y="18" width="292" height="24" fill="#f6f8fa"/>
+      <line x1="542" y1="42" x2="834" y2="42" stroke="#e5eaf0" stroke-width="1"/>
+      <circle cx="555" cy="30" r="2.6" fill="#d0d7de"/>
+      <circle cx="564" cy="30" r="2.6" fill="#d0d7de"/>
+      <circle cx="573" cy="30" r="2.6" fill="#d0d7de"/>
+      <text x="688" y="33.2" text-anchor="middle" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">artmarketplace</text>
+      
+      <!-- Gallery 3-column grid -->
+      <g transform="translate(556, 52)">
+        <!-- Card 1 (featured) -->
+        <rect width="82" height="86" rx="6" fill="#f6f8fa" stroke="rgba(2,132,199,0.28)" stroke-width="0.9"/>
+        <rect x="6" y="6" width="70" height="46" rx="4" fill="rgba(2,132,199,0.09)"/>
+        <circle cx="32" cy="27" r="13" fill="#0284c7" opacity="0.45"/>
+        <rect x="38" y="21" width="24" height="22" rx="4" fill="#0284c7" opacity="0.28"/>
+        <rect x="6" y="59" width="46" height="5" rx="2" fill="#d0d7de"/>
+        <rect x="6" y="69" width="28" height="4" rx="2" fill="#0284c7" opacity="0.7"/>
 
-    <!-- Title & Description -->
-    <text x="20" y="76" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" letter-spacing="-0.01em">ArtMarketplace</text>
-    <text x="20" y="102" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Digital art marketplace architecture</text>
-    <text x="20" y="121" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">spanning frontend, backend &amp; contracts.</text>
+        <!-- Card 2 -->
+        <rect x="90" width="82" height="86" rx="6" fill="#f6f8fa" stroke="#e5eaf0" stroke-width="0.9"/>
+        <rect x="96" y="6" width="70" height="46" rx="4" fill="#eff2f5"/>
+        <path d="M104 46 L124 20 L142 36 L152 25 L160 46 Z" fill="#6e7781" opacity="0.42"/>
+        <rect x="96" y="59" width="52" height="5" rx="2" fill="#d0d7de"/>
+        <rect x="96" y="69" width="32" height="4" rx="2" fill="#e5eaf0"/>
 
-    <!-- Stack Pills -->
-    <rect x="20" y="148" width="88" height="24" rx="6" fill="#f1f5f9" stroke="#d0d7de"/><text x="64.0" y="164" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600">TypeScript</text><rect x="116" y="148" width="74" height="24" rx="6" fill="#f1f5f9" stroke="#d0d7de"/><text x="153.2" y="164" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600">Frontend</text><rect x="198" y="148" width="68" height="24" rx="6" fill="#f1f5f9" stroke="#d0d7de"/><text x="232.2" y="164" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600">Backend</text><rect x="274" y="148" width="54" height="24" rx="6" fill="#f1f5f9" stroke="#d0d7de"/><text x="301.0" y="164" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600">Web3</text>
+        <!-- Card 3 -->
+        <rect x="180" width="82" height="86" rx="6" fill="#f6f8fa" stroke="#e5eaf0" stroke-width="0.9"/>
+        <rect x="186" y="6" width="70" height="46" rx="4" fill="#eff2f5"/>
+        <circle cx="221" cy="29" r="14" fill="none" stroke="#6e7781" stroke-width="2.2" opacity="0.48"/>
+        <circle cx="221" cy="29" r="6" fill="#6e7781" opacity="0.42"/>
+        <rect x="186" y="59" width="44" height="5" rx="2" fill="#d0d7de"/>
+        <rect x="186" y="69" width="26" height="4" rx="2" fill="#e5eaf0"/>
+      </g>
+    
+    </g>
+    <rect x="542.5" y="18.5" width="291" height="122" rx="9" fill="none" stroke="#d8dee4" stroke-width="1"/>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.5" y="0.5" width="859" height="135" rx="12" fill="none" stroke="#d8dee4" stroke-width="1"/>
   </g>
 </svg>
