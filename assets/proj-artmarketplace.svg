@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 140" width="860" height="140" role="img" aria-labelledby="pt-artmarketplace">
+  <title id="pt-artmarketplace">ArtMarketplace — Digital art marketplace spanning frontend, backend &amp; smart contracts.</title>
+  <defs>
+    <clipPath id="pc"><rect width="860" height="140" rx="13"/></clipPath>
+    <clipPath id="mw-clip"><rect x="0" y="0" width="248" height="114" rx="8"/></clipPath>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="60%" stop-color="#090f1f"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+    <radialGradient id="pneb" cx="84%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="psheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="m-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slab-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes twA { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.25; } }
+    @keyframes twB { 0%, 100% { opacity: 0.28; } 50% { opacity: 0.88; } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.42; } }
+    @keyframes hudBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .tw1 { animation: twA 4.8s ease-in-out infinite; }
+    .tw2 { animation: twB 5.8s ease-in-out infinite; }
+    .tw3 { animation: twA 6.4s ease-in-out infinite; }
+    .live-dot { animation: pulseDot 2.8s ease-in-out infinite; }
+    .hud-float { animation: hudBob 4.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .tw1,.tw2,.tw3,.live-dot,.hud-float { animation: none; } }
+  </style>
+
+  <g clip-path="url(#pc)">
+    <rect width="860" height="140" fill="url(#pbg)"/>
+    <rect width="860" height="140" fill="url(#pneb)"/>
+    <rect x="16" y="0.6" width="828" height="1" fill="url(#psheen)"/>
+
+    <g><circle cx="386.7" cy="78.4" r="0.54" fill="#fde68a" opacity="0.26"/><circle cx="91.1" cy="53.3" r="0.90" fill="#f8fafc" opacity="0.15"/><circle cx="488.6" cy="125.4" r="0.92" fill="#e0f2fe" opacity="0.82"/><circle cx="428.8" cy="68.5" r="0.72" fill="#e0f2fe" opacity="0.16"/><circle cx="134.1" cy="92.6" r="0.85" fill="#f8fafc" opacity="0.20"/><circle cx="600.3" cy="106.7" r="1.25" fill="#fde68a" opacity="0.33"/><circle class="tw1" style="animation-delay:-3.42s" cx="784.5" cy="111.9" r="0.55" fill="#bae6fd" opacity="0.45"/><circle cx="364.8" cy="50.1" r="0.67" fill="#f8fafc" opacity="0.25"/><circle cx="410.8" cy="22.6" r="0.82" fill="#e0f2fe" opacity="0.25"/><circle cx="203.9" cy="76.8" r="0.82" fill="#e0f2fe" opacity="0.18"/><circle cx="455.6" cy="44.8" r="0.60" fill="#bae6fd" opacity="0.24"/><circle cx="472.6" cy="58.1" r="0.92" fill="#c7d2fe" opacity="0.20"/><circle cx="47.0" cy="121.9" r="0.80" fill="#fde68a" opacity="0.28"/><circle cx="275.5" cy="82.9" r="0.64" fill="#f8fafc" opacity="0.26"/><circle cx="591.9" cy="86.5" r="0.56" fill="#bae6fd" opacity="0.36"/><circle cx="148.3" cy="49.4" r="0.60" fill="#f8fafc" opacity="0.22"/><circle cx="375.6" cy="110.0" r="0.66" fill="#e0f2fe" opacity="0.20"/><circle cx="351.5" cy="69.1" r="0.64" fill="#f8fafc" opacity="0.16"/><circle cx="253.8" cy="69.6" r="0.48" fill="#f8fafc" opacity="0.18"/><circle cx="143.4" cy="24.2" r="0.55" fill="#f8fafc" opacity="0.23"/><circle cx="748.0" cy="55.4" r="0.68" fill="#c7d2fe" opacity="0.68"/><circle cx="118.8" cy="45.4" r="0.53" fill="#f8fafc" opacity="0.25"/><circle cx="569.1" cy="127.5" r="0.95" fill="#c7d2fe" opacity="0.56"/><circle cx="663.0" cy="42.7" r="1.05" fill="#f8fafc" opacity="0.64"/><circle class="tw1" style="animation-delay:-2.18s" cx="551.7" cy="98.0" r="1.15" fill="#e0f2fe" opacity="0.70"/><circle cx="445.6" cy="40.4" r="0.61" fill="#bae6fd" opacity="0.19"/><circle cx="444.6" cy="95.9" r="0.72" fill="#fde68a" opacity="0.14"/><circle class="tw1" style="animation-delay:-0.78s" cx="309.9" cy="15.3" r="1.26" fill="#bae6fd" opacity="0.52"/><circle cx="180.0" cy="51.8" r="0.61" fill="#f8fafc" opacity="0.24"/><circle cx="38.4" cy="78.2" r="0.58" fill="#bae6fd" opacity="0.28"/><circle class="tw1" style="animation-delay:-0.05s" cx="55.2" cy="12.0" r="1.14" fill="#fde68a" opacity="0.33"/><circle cx="82.5" cy="110.5" r="0.61" fill="#c7d2fe" opacity="0.18"/><circle cx="253.7" cy="129.9" r="0.84" fill="#fde68a" opacity="0.41"/><circle cx="84.7" cy="88.8" r="0.69" fill="#f8fafc" opacity="0.27"/><circle cx="317.2" cy="104.7" r="0.64" fill="#f8fafc" opacity="0.16"/><circle cx="758.8" cy="40.9" r="0.76" fill="#f8fafc" opacity="0.70"/><circle class="tw1" style="animation-delay:-2.95s" cx="320.2" cy="128.2" r="0.98" fill="#e0f2fe" opacity="0.71"/><circle cx="648.0" cy="46.8" r="0.75" fill="#f8fafc" opacity="0.62"/></g>
+    <g class="tw1" opacity="0.78"><circle cx="532.0" cy="26.0" r="5.2" fill="#c4b5fd" opacity="0.16"/><path d="M532.0,22.0 Q532.6,25.4 536.0,26.0 Q532.6,26.6 532.0,30.0 Q531.4,26.6 528.0,26.0 Q531.4,25.4 532.0,22.0 Z" fill="#c4b5fd"/></g><g class="tw2" opacity="0.65"><circle cx="838.0" cy="120.0" r="4.7" fill="#e0f2fe" opacity="0.16"/><path d="M838.0,116.4 Q838.5,119.5 841.6,120.0 Q838.5,120.5 838.0,123.6 Q837.5,120.5 834.4,120.0 Q837.5,119.5 838.0,116.4 Z" fill="#e0f2fe"/></g>
+
+    <!-- Subtle Left Accent Star Marker -->
+    <circle cx="20" cy="38" r="2.2" fill="#a78bfa"/>
+    <circle cx="20" cy="38" r="5" fill="#a78bfa" opacity="0.22"/>
+
+    <!-- Left Content -->
+    <text x="32" y="44" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.02em">ArtMarketplace</text>
+    <rect x="439.1" y="27" width="70.9" height="22" rx="11" fill="#0d1527" stroke="#2d3f63" stroke-width="1"/><text x="449.1" y="41.3" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.05em">GITHUB</text><path d="M493.0 41.5 L500.2 34.3 M495.3 34.3 H500.2 V39.2" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="73" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">Digital art marketplace spanning frontend, backend &amp; smart contracts.</text>
+    <rect x="32.0" y="95" width="84.0" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="74.0" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">TypeScript</text><rect x="124.0" y="95" width="71.2" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="159.6" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Frontend</text><rect x="203.2" y="95" width="64.8" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="235.6" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Backend</text><rect x="276.0" y="95" width="45.6" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="298.8" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Web3</text>
+
+    <!-- RIGHT: True Multi-Layer 3D Perspective-Tilted Floating Glass UI Card -->
+    <g transform="translate(566, 36) skewY(-5.5)">
+      <!-- Plane 0: Deep Space Cast Shadow & Glow Floor -->
+      <rect x="12" y="14" width="248" height="114" rx="9" fill="#02050e" opacity="0.72"/>
+      <rect x="10" y="12" width="248" height="114" rx="9" fill="#a78bfa" opacity="0.06"/>
+
+      <!-- Plane 1: 3D Extruded Glass Slab Rim Thickness -->
+      <rect x="5" y="6" width="248" height="114" rx="8.5" fill="#0b1326" stroke="url(#slab-edge)" stroke-width="1"/>
+
+      <!-- Plane 2: Main Frosted Glass Application Surface -->
+      <g clip-path="url(#mw-clip)">
+        <rect width="248" height="114" fill="#080e1c"/>
+        <rect width="248" height="23" fill="#0d1527"/>
+        <line x1="0" y1="23" x2="248" y2="23" stroke="#172238" stroke-width="1"/>
+        <circle cx="12" cy="11.5" r="2.4" fill="#334155"/>
+        <circle cx="20.5" cy="11.5" r="2.4" fill="#334155"/>
+        <circle cx="29" cy="11.5" r="2.4" fill="#334155"/>
+        <text x="41" y="14.5" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.1">artmarketplace</text>
+        
+      <!-- 3-column cosmic gallery grid -->
+      <g transform="translate(14, 34)">
+        <rect width="68" height="68" rx="5.5" fill="#0b1324" stroke="#a78bfa" stroke-width="0.9" stroke-opacity="0.65"/>
+        <rect x="5" y="5" width="58" height="38" rx="3.5" fill="#181b38"/>
+        <circle cx="27" cy="22" r="11" fill="#a78bfa" opacity="0.58"/>
+        <rect x="31" y="17" width="20" height="19" rx="3.5" fill="#38bdf8" opacity="0.34"/>
+        <rect x="5" y="49" width="38" height="4" rx="2" fill="#475569"/>
+        <rect x="5" y="57" width="24" height="3.5" rx="1.5" fill="#c4b5fd" opacity="0.8"/>
+
+        <rect x="76" width="68" height="68" rx="5.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.9"/>
+        <rect x="81" y="5" width="58" height="38" rx="3.5" fill="#111a2e"/>
+        <path d="M88 39 L104 17 L119 31 L127 21 L134 39 Z" fill="#64748b" opacity="0.55"/>
+        <rect x="81" y="49" width="42" height="4" rx="2" fill="#334155"/>
+        <rect x="81" y="57" width="26" height="3.5" rx="1.5" fill="#1e293b"/>
+
+        <rect x="152" width="68" height="68" rx="5.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.9"/>
+        <rect x="157" y="5" width="58" height="38" rx="3.5" fill="#111a2e"/>
+        <circle cx="186" cy="24" r="11" fill="none" stroke="#64748b" stroke-width="2" opacity="0.6"/>
+        <circle cx="186" cy="24" r="4.5" fill="#a78bfa" opacity="0.5"/>
+        <rect x="157" y="49" width="34" height="4" rx="2" fill="#334155"/>
+        <rect x="157" y="57" width="22" height="3.5" rx="1.5" fill="#1e293b"/>
+      </g>
+    
+      </g>
+      <rect x="0.5" y="0.5" width="247" height="113" rx="8" fill="none" stroke="#2d3f63" stroke-width="1"/>
+
+      <!-- Plane 3: Elevated Floating HUD Layer -->
+      
+      <!-- Floating 3D Mint/Bid HUD -->
+      <g transform="translate(168, -7)">
+        <g class="hud-float">
+          <rect x="3" y="6" width="76" height="21" rx="6" fill="#020617" opacity="0.72"/>
+          <rect width="76" height="21" rx="6" fill="#181736" stroke="#a78bfa" stroke-width="1"/>
+          <circle cx="11" cy="10.5" r="2.5" fill="#c4b5fd"/>
+          <text x="19" y="13.8" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.4" font-weight="600">Curated</text>
+        </g>
+      </g>
+    
+    </g>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.5" y="0.5" width="859" height="139" rx="13" fill="none" stroke="#1e2a42" stroke-width="1"/>
+  </g>
+</svg>

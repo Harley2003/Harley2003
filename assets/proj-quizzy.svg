@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 140" width="860" height="140" role="img" aria-labelledby="pt-quizzy">
+  <title id="pt-quizzy">Quizzy — Interactive quiz application with realtime flow and modular design.</title>
+  <defs>
+    <clipPath id="pc"><rect width="860" height="140" rx="13"/></clipPath>
+    <clipPath id="mw-clip"><rect x="0" y="0" width="248" height="114" rx="8"/></clipPath>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="60%" stop-color="#090f1f"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+    <radialGradient id="pneb" cx="84%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="psheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="m-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slab-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes twA { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.25; } }
+    @keyframes twB { 0%, 100% { opacity: 0.28; } 50% { opacity: 0.88; } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.42; } }
+    @keyframes hudBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .tw1 { animation: twA 4.8s ease-in-out infinite; }
+    .tw2 { animation: twB 5.8s ease-in-out infinite; }
+    .tw3 { animation: twA 6.4s ease-in-out infinite; }
+    .live-dot { animation: pulseDot 2.8s ease-in-out infinite; }
+    .hud-float { animation: hudBob 4.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .tw1,.tw2,.tw3,.live-dot,.hud-float { animation: none; } }
+  </style>
+
+  <g clip-path="url(#pc)">
+    <rect width="860" height="140" fill="url(#pbg)"/>
+    <rect width="860" height="140" fill="url(#pneb)"/>
+    <rect x="16" y="0.6" width="828" height="1" fill="url(#psheen)"/>
+
+    <g><circle cx="103.8" cy="69.2" r="0.63" fill="#bae6fd" opacity="0.14"/><circle cx="768.1" cy="88.3" r="1.11" fill="#bae6fd" opacity="0.70"/><circle cx="122.5" cy="114.2" r="0.69" fill="#c7d2fe" opacity="0.21"/><circle cx="401.3" cy="83.8" r="0.51" fill="#f8fafc" opacity="0.30"/><circle cx="543.9" cy="123.3" r="0.92" fill="#f8fafc" opacity="0.78"/><circle cx="509.6" cy="102.8" r="0.66" fill="#e0f2fe" opacity="0.12"/><circle cx="110.3" cy="34.3" r="0.85" fill="#c7d2fe" opacity="0.29"/><circle cx="546.4" cy="89.8" r="0.75" fill="#bae6fd" opacity="0.45"/><circle cx="366.6" cy="123.8" r="0.56" fill="#e0f2fe" opacity="0.12"/><circle class="tw1" style="animation-delay:-4.51s" cx="539.0" cy="98.4" r="0.94" fill="#e0f2fe" opacity="0.37"/><circle cx="154.1" cy="113.5" r="0.79" fill="#f8fafc" opacity="0.28"/><circle cx="333.8" cy="50.1" r="0.76" fill="#e0f2fe" opacity="0.28"/><circle cx="199.0" cy="86.4" r="0.62" fill="#bae6fd" opacity="0.25"/><circle cx="484.6" cy="85.5" r="0.61" fill="#f8fafc" opacity="0.29"/><circle cx="104.1" cy="84.7" r="0.54" fill="#bae6fd" opacity="0.22"/><circle class="tw1" style="animation-delay:-0.80s" cx="728.3" cy="102.1" r="1.22" fill="#f8fafc" opacity="0.39"/><circle cx="849.0" cy="110.6" r="1.19" fill="#c7d2fe" opacity="0.41"/><circle cx="346.5" cy="23.5" r="0.85" fill="#fde68a" opacity="0.24"/><circle cx="195.9" cy="109.2" r="0.71" fill="#bae6fd" opacity="0.13"/><circle cx="689.0" cy="94.0" r="1.05" fill="#bae6fd" opacity="0.62"/><circle cx="288.1" cy="89.0" r="0.57" fill="#f8fafc" opacity="0.29"/><circle class="tw1" style="animation-delay:-2.58s" cx="534.9" cy="84.1" r="0.56" fill="#f8fafc" opacity="0.37"/><circle cx="664.5" cy="103.4" r="0.79" fill="#f8fafc" opacity="0.76"/><circle cx="378.4" cy="21.8" r="0.56" fill="#bae6fd" opacity="0.15"/><circle cx="132.0" cy="118.9" r="0.64" fill="#f8fafc" opacity="0.22"/><circle cx="427.7" cy="118.1" r="0.90" fill="#c7d2fe" opacity="0.22"/><circle cx="357.8" cy="39.5" r="0.50" fill="#e0f2fe" opacity="0.25"/><circle class="tw1" style="animation-delay:-5.78s" cx="558.1" cy="69.1" r="0.57" fill="#e0f2fe" opacity="0.83"/><circle cx="728.4" cy="53.2" r="0.73" fill="#bae6fd" opacity="0.72"/><circle cx="608.7" cy="41.2" r="1.13" fill="#e0f2fe" opacity="0.80"/><circle cx="365.1" cy="110.4" r="0.79" fill="#e0f2fe" opacity="0.21"/><circle cx="786.7" cy="10.1" r="0.61" fill="#c7d2fe" opacity="0.69"/><circle cx="649.8" cy="86.9" r="0.92" fill="#e0f2fe" opacity="0.36"/><circle cx="360.7" cy="56.1" r="0.66" fill="#f8fafc" opacity="0.24"/><circle cx="48.6" cy="10.3" r="1.19" fill="#f8fafc" opacity="0.48"/><circle cx="224.2" cy="27.9" r="0.88" fill="#bae6fd" opacity="0.14"/><circle cx="356.5" cy="112.2" r="0.73" fill="#fde68a" opacity="0.23"/><circle cx="10.1" cy="90.8" r="0.76" fill="#e0f2fe" opacity="0.29"/></g>
+    <g class="tw1" opacity="0.78"><circle cx="532.0" cy="26.0" r="5.2" fill="#fde68a" opacity="0.16"/><path d="M532.0,22.0 Q532.6,25.4 536.0,26.0 Q532.6,26.6 532.0,30.0 Q531.4,26.6 528.0,26.0 Q531.4,25.4 532.0,22.0 Z" fill="#fde68a"/></g><g class="tw2" opacity="0.65"><circle cx="838.0" cy="120.0" r="4.7" fill="#e0f2fe" opacity="0.16"/><path d="M838.0,116.4 Q838.5,119.5 841.6,120.0 Q838.5,120.5 838.0,123.6 Q837.5,120.5 834.4,120.0 Q837.5,119.5 838.0,116.4 Z" fill="#e0f2fe"/></g>
+
+    <!-- Subtle Left Accent Star Marker -->
+    <circle cx="20" cy="38" r="2.2" fill="#fbbf24"/>
+    <circle cx="20" cy="38" r="5" fill="#fbbf24" opacity="0.22"/>
+
+    <!-- Left Content -->
+    <text x="32" y="44" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.02em">Quizzy</text>
+    <rect x="439.1" y="27" width="70.9" height="22" rx="11" fill="#0d1527" stroke="#2d3f63" stroke-width="1"/><text x="449.1" y="41.3" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.05em">GITHUB</text><path d="M493.0 41.5 L500.2 34.3 M495.3 34.3 H500.2 V39.2" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="73" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">Interactive quiz application with realtime flow and modular design.</text>
+    <rect x="32.0" y="95" width="84.0" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="74.0" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">JavaScript</text><rect x="124.0" y="95" width="58.4" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="153.2" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Client</text><rect x="190.4" y="95" width="58.4" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="219.6" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Server</text><rect x="256.8" y="95" width="71.2" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="292.4" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Realtime</text>
+
+    <!-- RIGHT: True Multi-Layer 3D Perspective-Tilted Floating Glass UI Card -->
+    <g transform="translate(566, 36) skewY(-5.5)">
+      <!-- Plane 0: Deep Space Cast Shadow & Glow Floor -->
+      <rect x="12" y="14" width="248" height="114" rx="9" fill="#02050e" opacity="0.72"/>
+      <rect x="10" y="12" width="248" height="114" rx="9" fill="#fbbf24" opacity="0.06"/>
+
+      <!-- Plane 1: 3D Extruded Glass Slab Rim Thickness -->
+      <rect x="5" y="6" width="248" height="114" rx="8.5" fill="#0b1326" stroke="url(#slab-edge)" stroke-width="1"/>
+
+      <!-- Plane 2: Main Frosted Glass Application Surface -->
+      <g clip-path="url(#mw-clip)">
+        <rect width="248" height="114" fill="#080e1c"/>
+        <rect width="248" height="23" fill="#0d1527"/>
+        <line x1="0" y1="23" x2="248" y2="23" stroke="#172238" stroke-width="1"/>
+        <circle cx="12" cy="11.5" r="2.4" fill="#334155"/>
+        <circle cx="20.5" cy="11.5" r="2.4" fill="#334155"/>
+        <circle cx="29" cy="11.5" r="2.4" fill="#334155"/>
+        <text x="41" y="14.5" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.1">quizzy / live</text>
+        
+      <!-- Segmented step track -->
+      <g transform="translate(14, 33)">
+        <rect x="0" width="38" height="3.2" rx="1.6" fill="#fbbf24"/>
+        <rect x="42" width="38" height="3.2" rx="1.6" fill="#fbbf24"/>
+        <rect x="84" width="38" height="3.2" rx="1.6" fill="#fbbf24"/>
+        <rect x="126" width="38" height="3.2" rx="1.6" fill="#1e293b"/>
+        <rect x="168" width="38" height="3.2" rx="1.6" fill="#1e293b"/>
+      </g>
+
+      <!-- Question lines -->
+      <rect x="14" y="45" width="136" height="5.5" rx="2.2" fill="#334155"/>
+      <rect x="14" y="54" width="90" height="3.8" rx="1.8" fill="#1e293b"/>
+
+      <!-- 2x2 Options -->
+      <rect x="14" y="65" width="106" height="17" rx="4.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.9"/>
+      <circle cx="24" cy="73.5" r="3.4" fill="none" stroke="#334155" stroke-width="1"/>
+      <rect x="33" y="71.8" width="54" height="3.5" rx="1.5" fill="#334155"/>
+
+      <rect x="128" y="65" width="106" height="17" rx="4.5" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="1"/>
+      <circle cx="138" cy="73.5" r="3.6" fill="#fbbf24"/>
+      <path d="M136.4 73.5 L137.5 74.6 L139.7 72.3" fill="none" stroke="#090f1f" stroke-width="1.2" stroke-linecap="round"/>
+      <rect x="147" y="71.8" width="60" height="3.5" rx="1.5" fill="#fde68a"/>
+
+      <rect x="14" y="87" width="106" height="17" rx="4.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.9"/>
+      <circle cx="24" cy="95.5" r="3.4" fill="none" stroke="#334155" stroke-width="1"/>
+      <rect x="33" y="93.8" width="44" height="3.5" rx="1.5" fill="#1e293b"/>
+
+      <rect x="128" y="87" width="106" height="17" rx="4.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.9"/>
+      <circle cx="138" cy="95.5" r="3.4" fill="none" stroke="#334155" stroke-width="1"/>
+      <rect x="147" y="93.8" width="50" height="3.5" rx="1.5" fill="#1e293b"/>
+    
+      </g>
+      <rect x="0.5" y="0.5" width="247" height="113" rx="8" fill="none" stroke="#2d3f63" stroke-width="1"/>
+
+      <!-- Plane 3: Elevated Floating HUD Layer -->
+      
+      <!-- Floating 3D Score HUD -->
+      <g transform="translate(172, -7)">
+        <g class="hud-float">
+          <rect x="3" y="6" width="72" height="21" rx="6" fill="#020617" opacity="0.72"/>
+          <rect width="72" height="21" rx="6" fill="#241c0d" stroke="#fbbf24" stroke-width="1"/>
+          <text x="36" y="13.8" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.4" font-weight="600">03 / 05</text>
+        </g>
+      </g>
+    
+    </g>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.5" y="0.5" width="859" height="139" rx="13" fill="none" stroke="#1e2a42" stroke-width="1"/>
+  </g>
+</svg>

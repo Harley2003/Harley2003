@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 140" width="860" height="140" role="img" aria-labelledby="pt-lms">
+  <title id="pt-lms">Learning Management System — End-to-end course &amp; student platform with client-server workflow.</title>
+  <defs>
+    <clipPath id="pc"><rect width="860" height="140" rx="13"/></clipPath>
+    <clipPath id="mw-clip"><rect x="0" y="0" width="248" height="114" rx="8"/></clipPath>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="60%" stop-color="#090f1f"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+    <radialGradient id="pneb" cx="84%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="psheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="m-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slab-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes twA { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.25; } }
+    @keyframes twB { 0%, 100% { opacity: 0.28; } 50% { opacity: 0.88; } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.42; } }
+    @keyframes hudBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .tw1 { animation: twA 4.8s ease-in-out infinite; }
+    .tw2 { animation: twB 5.8s ease-in-out infinite; }
+    .tw3 { animation: twA 6.4s ease-in-out infinite; }
+    .live-dot { animation: pulseDot 2.8s ease-in-out infinite; }
+    .hud-float { animation: hudBob 4.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .tw1,.tw2,.tw3,.live-dot,.hud-float { animation: none; } }
+  </style>
+
+  <g clip-path="url(#pc)">
+    <rect width="860" height="140" fill="url(#pbg)"/>
+    <rect width="860" height="140" fill="url(#pneb)"/>
+    <rect x="16" y="0.6" width="828" height="1" fill="url(#psheen)"/>
+
+    <g><circle class="tw1" style="animation-delay:-4.26s" cx="369.0" cy="130.0" r="0.98" fill="#c7d2fe" opacity="0.32"/><circle cx="412.8" cy="101.5" r="0.61" fill="#f8fafc" opacity="0.27"/><circle cx="96.3" cy="63.3" r="0.63" fill="#e0f2fe" opacity="0.25"/><circle cx="337.6" cy="110.8" r="0.71" fill="#c7d2fe" opacity="0.17"/><circle cx="569.9" cy="129.0" r="0.65" fill="#f8fafc" opacity="0.80"/><circle cx="16.8" cy="124.4" r="1.13" fill="#f8fafc" opacity="0.44"/><circle cx="496.2" cy="35.0" r="0.47" fill="#e0f2fe" opacity="0.15"/><circle cx="458.6" cy="94.2" r="0.92" fill="#f8fafc" opacity="0.27"/><circle cx="752.2" cy="44.9" r="1.14" fill="#fde68a" opacity="0.67"/><circle class="tw1" style="animation-delay:-2.69s" cx="801.4" cy="105.8" r="0.65" fill="#f8fafc" opacity="0.63"/><circle cx="823.4" cy="122.0" r="0.77" fill="#e0f2fe" opacity="0.54"/><circle cx="562.9" cy="100.6" r="1.32" fill="#fde68a" opacity="0.69"/><circle class="tw1" style="animation-delay:-1.37s" cx="705.2" cy="93.8" r="0.75" fill="#bae6fd" opacity="0.51"/><circle cx="544.6" cy="66.1" r="0.72" fill="#bae6fd" opacity="0.69"/><circle cx="315.9" cy="77.6" r="0.82" fill="#e0f2fe" opacity="0.24"/><circle cx="198.7" cy="33.7" r="0.84" fill="#e0f2fe" opacity="0.13"/><circle cx="254.9" cy="105.8" r="0.92" fill="#bae6fd" opacity="0.27"/><circle cx="176.0" cy="21.7" r="0.71" fill="#f8fafc" opacity="0.28"/><circle class="tw1" style="animation-delay:-3.55s" cx="832.7" cy="63.5" r="0.62" fill="#f8fafc" opacity="0.66"/><circle cx="335.9" cy="82.7" r="0.74" fill="#f8fafc" opacity="0.19"/><circle cx="275.4" cy="61.0" r="0.76" fill="#f8fafc" opacity="0.26"/><circle class="tw1" style="animation-delay:-3.47s" cx="685.7" cy="59.7" r="0.69" fill="#e0f2fe" opacity="0.34"/><circle cx="591.8" cy="35.1" r="0.71" fill="#c7d2fe" opacity="0.31"/><circle cx="696.8" cy="32.0" r="0.82" fill="#e0f2fe" opacity="0.84"/><circle class="tw1" style="animation-delay:-1.52s" cx="228.4" cy="17.6" r="0.94" fill="#e0f2fe" opacity="0.60"/><circle cx="825.3" cy="33.2" r="0.59" fill="#fde68a" opacity="0.66"/><circle cx="584.3" cy="119.4" r="0.70" fill="#f8fafc" opacity="0.71"/><circle class="tw1" style="animation-delay:-0.03s" cx="649.3" cy="30.0" r="1.15" fill="#e0f2fe" opacity="0.62"/><circle cx="331.8" cy="102.1" r="0.68" fill="#c7d2fe" opacity="0.16"/><circle cx="246.5" cy="13.3" r="0.98" fill="#c7d2fe" opacity="0.40"/><circle cx="171.8" cy="45.4" r="0.53" fill="#f8fafc" opacity="0.30"/><circle cx="790.8" cy="98.1" r="1.07" fill="#c7d2fe" opacity="0.40"/><circle cx="142.9" cy="112.7" r="0.48" fill="#fde68a" opacity="0.27"/><circle cx="75.4" cy="122.6" r="0.49" fill="#c7d2fe" opacity="0.20"/><circle cx="111.6" cy="67.6" r="0.91" fill="#f8fafc" opacity="0.27"/><circle cx="391.7" cy="36.1" r="0.80" fill="#c7d2fe" opacity="0.16"/><circle cx="54.0" cy="53.9" r="0.53" fill="#f8fafc" opacity="0.29"/><circle cx="360.1" cy="61.7" r="0.80" fill="#bae6fd" opacity="0.21"/></g>
+    <g class="tw1" opacity="0.78"><circle cx="532.0" cy="26.0" r="5.2" fill="#5eead4" opacity="0.16"/><path d="M532.0,22.0 Q532.6,25.4 536.0,26.0 Q532.6,26.6 532.0,30.0 Q531.4,26.6 528.0,26.0 Q531.4,25.4 532.0,22.0 Z" fill="#5eead4"/></g><g class="tw2" opacity="0.65"><circle cx="838.0" cy="120.0" r="4.7" fill="#e0f2fe" opacity="0.16"/><path d="M838.0,116.4 Q838.5,119.5 841.6,120.0 Q838.5,120.5 838.0,123.6 Q837.5,120.5 834.4,120.0 Q837.5,119.5 838.0,116.4 Z" fill="#e0f2fe"/></g>
+
+    <!-- Subtle Left Accent Star Marker -->
+    <circle cx="20" cy="38" r="2.2" fill="#2dd4bf"/>
+    <circle cx="20" cy="38" r="5" fill="#2dd4bf" opacity="0.22"/>
+
+    <!-- Left Content -->
+    <text x="32" y="44" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.02em">Learning Management System</text>
+    <rect x="439.1" y="27" width="70.9" height="22" rx="11" fill="#0d1527" stroke="#2d3f63" stroke-width="1"/><text x="449.1" y="41.3" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.05em">GITHUB</text><path d="M493.0 41.5 L500.2 34.3 M495.3 34.3 H500.2 V39.2" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="73" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">End-to-end course &amp; student platform with client-server workflow.</text>
+    <rect x="32.0" y="95" width="84.0" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="74.0" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">TypeScript</text><rect x="124.0" y="95" width="58.4" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="153.2" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Client</text><rect x="190.4" y="95" width="58.4" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="219.6" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Server</text><rect x="256.8" y="95" width="77.6" height="24" rx="6" fill="#0d1527" stroke="#1e2a42" stroke-width="1"/><text x="295.6" y="110.6" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Dashboard</text>
+
+    <!-- RIGHT: True Multi-Layer 3D Perspective-Tilted Floating Glass UI Card -->
+    <g transform="translate(566, 36) skewY(-5.5)">
+      <!-- Plane 0: Deep Space Cast Shadow & Glow Floor -->
+      <rect x="12" y="14" width="248" height="114" rx="9" fill="#02050e" opacity="0.72"/>
+      <rect x="10" y="12" width="248" height="114" rx="9" fill="#2dd4bf" opacity="0.06"/>
+
+      <!-- Plane 1: 3D Extruded Glass Slab Rim Thickness -->
+      <rect x="5" y="6" width="248" height="114" rx="8.5" fill="#0b1326" stroke="url(#slab-edge)" stroke-width="1"/>
+
+      <!-- Plane 2: Main Frosted Glass Application Surface -->
+      <g clip-path="url(#mw-clip)">
+        <rect width="248" height="114" fill="#080e1c"/>
+        <rect width="248" height="23" fill="#0d1527"/>
+        <line x1="0" y1="23" x2="248" y2="23" stroke="#172238" stroke-width="1"/>
+        <circle cx="12" cy="11.5" r="2.4" fill="#334155"/>
+        <circle cx="20.5" cy="11.5" r="2.4" fill="#334155"/>
+        <circle cx="29" cy="11.5" r="2.4" fill="#334155"/>
+        <text x="41" y="14.5" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.1">lms / courses</text>
+        
+      <!-- Left sidebar -->
+      <line x1="58" y1="24" x2="58" y2="108" stroke="#17233b" stroke-width="1"/>
+      <rect x="12" y="34" width="36" height="9" rx="2.5" fill="rgba(45,212,191,0.16)" stroke="#2dd4bf" stroke-width="0.7" stroke-opacity="0.6"/>
+      <rect x="17" y="37" width="20" height="3" rx="1.5" fill="#2dd4bf"/>
+      <rect x="12" y="49" width="32" height="4.5" rx="2" fill="#1e293b"/>
+      <rect x="12" y="60" width="26" height="4.5" rx="2" fill="#1e293b"/>
+      <rect x="12" y="71" width="30" height="4.5" rx="2" fill="#1e293b"/>
+
+      <!-- Progress bar & modules -->
+      <rect x="68" y="34" width="76" height="5" rx="2" fill="#334155"/>
+      <rect x="68" y="44" width="166" height="4.5" rx="2.2" fill="#1a2640"/>
+      <rect x="68" y="44" width="128" height="4.5" rx="2.2" fill="#2dd4bf"/>
+
+      <rect x="68" y="56" width="166" height="14" rx="3.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.8"/>
+      <circle cx="77" cy="63" r="3.2" fill="rgba(52,211,153,0.16)" stroke="#34d399" stroke-width="1"/>
+      <path d="M75.5 63 L76.6 64.1 L78.6 61.9" fill="none" stroke="#34d399" stroke-width="1" stroke-linecap="round"/>
+      <rect x="85" y="61" width="78" height="3.8" rx="1.8" fill="#334155"/>
+
+      <rect x="68" y="74" width="166" height="14" rx="3.5" fill="#0b1324" stroke="#1e2d4a" stroke-width="0.8"/>
+      <circle cx="77" cy="81" r="3.2" fill="rgba(52,211,153,0.16)" stroke="#34d399" stroke-width="1"/>
+      <path d="M75.5 81 L76.6 82.1 L78.6 79.9" fill="none" stroke="#34d399" stroke-width="1" stroke-linecap="round"/>
+      <rect x="85" y="79" width="96" height="3.8" rx="1.8" fill="#334155"/>
+
+      <rect x="68" y="92" width="166" height="14" rx="3.5" fill="#0b1324" stroke="#2dd4bf" stroke-width="0.8" stroke-opacity="0.65"/>
+      <circle cx="77" cy="99" r="3.2" fill="rgba(45,212,191,0.16)" stroke="#2dd4bf" stroke-width="1"/>
+      <rect x="85" y="97" width="64" height="3.8" rx="1.8" fill="#2dd4bf" opacity="0.75"/>
+    
+      </g>
+      <rect x="0.5" y="0.5" width="247" height="113" rx="8" fill="none" stroke="#2d3f63" stroke-width="1"/>
+
+      <!-- Plane 3: Elevated Floating HUD Layer -->
+      
+      <!-- Floating 3D Progress HUD -->
+      <g transform="translate(170, -7)">
+        <g class="hud-float">
+          <rect x="3" y="6" width="74" height="21" rx="6" fill="#020617" opacity="0.72"/>
+          <rect width="74" height="21" rx="6" fill="#0c2229" stroke="#2dd4bf" stroke-width="1"/>
+          <text x="37" y="13.8" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="600">78% Done</text>
+        </g>
+      </g>
+    
+    </g>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.5" y="0.5" width="859" height="139" rx="13" fill="none" stroke="#1e2a42" stroke-width="1"/>
+  </g>
+</svg>
